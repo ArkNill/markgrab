@@ -54,7 +54,7 @@ markgrab = "markgrab.__main__:main"
 markgrab-mcp = "markgrab.mcp_server:main"
 
 [build-system]
-requires = ["setuptools>=75.0"]
+requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [tool.ruff]
