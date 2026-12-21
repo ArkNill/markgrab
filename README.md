@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/markgrab)](https://pypi.org/project/markgrab/)
 [![Python](https://img.shields.io/pypi/pyversions/markgrab)](https://pypi.org/project/markgrab/)
-[![License](https://img.shields.io/github/license/QuartzUnit/markgrab)](https://github.com/QuartzUnit/markgrab/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-114%20passed-brightgreen)]()
 
 > [한국어 문서](README.ko.md) · [llms.txt](llms.txt)
@@ -133,7 +133,7 @@ For HTML pages, if the initial httpx fetch yields fewer than 50 words, MarkGrab 
 
 - **Legal compliance**: Users are responsible for ensuring that their use of MarkGrab complies with all applicable laws, including but not limited to the Computer Fraud and Abuse Act (CFAA), the Digital Millennium Copyright Act (DMCA), GDPR, and equivalent legislation in their jurisdiction.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. See the [LICENSE](LICENSE) file for the full MIT license text.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. See the [LICENSE](LICENSE) file for the full MITNC-1.0 license text.
 
 ## Acknowledgments
 
@@ -153,7 +153,7 @@ Built with [httpx](https://github.com/encode/httpx), [BeautifulSoup](https://www
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (MIT + No Claude)
 
 <!-- mcp-name: io.github.ArkNill/markgrab -->
 

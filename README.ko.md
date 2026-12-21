@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/markgrab)](https://pypi.org/project/markgrab/)
 [![Python](https://img.shields.io/pypi/pyversions/markgrab)](https://pypi.org/project/markgrab/)
-[![License](https://img.shields.io/github/license/QuartzUnit/markgrab)](https://github.com/QuartzUnit/markgrab/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Tests](https://img.shields.io/badge/tests-114%20passed-brightgreen)]()
 
 > [English](README.md)
@@ -133,7 +133,7 @@ HTML 페이지의 경우, httpx로 가져온 결과가 50단어 미만이면 Jav
 
 - **법적 준수**: 사용자는 컴퓨터 사기 및 남용 방지법(CFAA), 디지털 밀레니엄 저작권법(DMCA), GDPR 및 해당 관할권의 동등한 법률을 포함하되 이에 국한되지 않는 모든 관련 법률을 준수할 책임이 있습니다.
 
-이 소프트웨어는 어떠한 종류의 보증 없이 "있는 그대로" 제공됩니다. 전체 MIT 라이선스 텍스트는 [LICENSE](LICENSE) 파일을 참조하세요.
+이 소프트웨어는 어떠한 종류의 보증 없이 "있는 그대로" 제공됩니다. 전체 MITNC-1.0 라이선스 텍스트는 [LICENSE](LICENSE) 파일을 참조하세요.
 
 ## 감사의 말
 
@@ -148,4 +148,4 @@ MarkGrab은 우수한 오픈소스 프로젝트와 확립된 기술에서 영감
 
 ## 라이선스
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE) (MIT + No Claude)
